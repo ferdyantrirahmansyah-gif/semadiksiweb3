@@ -3339,8 +3339,8 @@ export default function AdminDashboard() {
                   <button
                     onClick={() => setGformSubTab("pertanyaan")}
                     className={`py-3.5 px-4 font-bold text-sm border-b-2 transition-all flex items-center gap-2 cursor-pointer ${gformSubTab === "pertanyaan"
-                        ? "border-purple-800 text-purple-950"
-                        : "border-transparent text-on-surface-variant hover:text-on-surface"
+                      ? "border-purple-800 text-purple-950"
+                      : "border-transparent text-on-surface-variant hover:text-on-surface"
                       }`}
                   >
                     <span className="material-symbols-outlined text-base">help</span>
@@ -3350,8 +3350,8 @@ export default function AdminDashboard() {
                   <button
                     onClick={() => setGformSubTab("jawaban")}
                     className={`py-3.5 px-4 font-bold text-sm border-b-2 transition-all flex items-center gap-2 cursor-pointer ${gformSubTab === "jawaban"
-                        ? "border-purple-800 text-purple-950"
-                        : "border-transparent text-on-surface-variant hover:text-on-surface"
+                      ? "border-purple-800 text-purple-950"
+                      : "border-transparent text-on-surface-variant hover:text-on-surface"
                       }`}
                   >
                     <span className="material-symbols-outlined text-base">forum</span>
@@ -3364,8 +3364,8 @@ export default function AdminDashboard() {
                   <button
                     onClick={() => setGformSubTab("setelan")}
                     className={`py-3.5 px-4 font-bold text-sm border-b-2 transition-all flex items-center gap-2 cursor-pointer ${gformSubTab === "setelan"
-                        ? "border-purple-800 text-purple-950"
-                        : "border-transparent text-on-surface-variant hover:text-on-surface"
+                      ? "border-purple-800 text-purple-950"
+                      : "border-transparent text-on-surface-variant hover:text-on-surface"
                       }`}
                   >
                     <span className="material-symbols-outlined text-base">settings</span>
@@ -3380,8 +3380,8 @@ export default function AdminDashboard() {
                   <button
                     onClick={() => { setFormBuilderActiveForm("pencairan"); setIndividualResponseIndex(0); }}
                     className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all cursor-pointer ${formBuilderActiveForm === "pencairan"
-                        ? "bg-purple-800 text-white shadow-xs"
-                        : "text-on-surface-variant hover:bg-surface-container-high"
+                      ? "bg-purple-800 text-white shadow-xs"
+                      : "text-on-surface-variant hover:bg-surface-container-high"
                       }`}
                   >
                     <span className="material-symbols-outlined text-base">payments</span>
@@ -3391,8 +3391,8 @@ export default function AdminDashboard() {
                   <button
                     onClick={() => { setFormBuilderActiveForm("pelaporan"); setIndividualResponseIndex(0); }}
                     className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all cursor-pointer ${formBuilderActiveForm === "pelaporan"
-                        ? "bg-purple-800 text-white shadow-xs"
-                        : "text-on-surface-variant hover:bg-surface-container-high"
+                      ? "bg-purple-800 text-white shadow-xs"
+                      : "text-on-surface-variant hover:bg-surface-container-high"
                       }`}
                   >
                     <span className="material-symbols-outlined text-base">description</span>
@@ -3402,8 +3402,8 @@ export default function AdminDashboard() {
                   <button
                     onClick={() => { setFormBuilderActiveForm("monev"); setIndividualResponseIndex(0); }}
                     className={`flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs md:text-sm font-bold transition-all cursor-pointer ${formBuilderActiveForm === "monev"
-                        ? "bg-purple-800 text-white shadow-xs"
-                        : "text-on-surface-variant hover:bg-surface-container-high"
+                      ? "bg-purple-800 text-white shadow-xs"
+                      : "text-on-surface-variant hover:bg-surface-container-high"
                       }`}
                   >
                     <span className="material-symbols-outlined text-base">analytics</span>
@@ -3673,8 +3673,8 @@ export default function AdminDashboard() {
                       <button
                         onClick={() => { setFormBuilderActiveForm("pencairan"); setIndividualResponseIndex(0); }}
                         className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${formBuilderActiveForm === "pencairan"
-                            ? "bg-purple-800 text-white shadow-xs"
-                            : "bg-surface-container-high text-on-surface-variant hover:bg-purple-100"
+                          ? "bg-purple-800 text-white shadow-xs"
+                          : "bg-surface-container-high text-on-surface-variant hover:bg-purple-100"
                           }`}
                       >
                         Form 1: Pengajuan Pencairan ({pencairanList.length})
@@ -3682,8 +3682,8 @@ export default function AdminDashboard() {
                       <button
                         onClick={() => { setFormBuilderActiveForm("pelaporan"); setIndividualResponseIndex(0); }}
                         className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${formBuilderActiveForm === "pelaporan"
-                            ? "bg-purple-800 text-white shadow-xs"
-                            : "bg-surface-container-high text-on-surface-variant hover:bg-purple-100"
+                          ? "bg-purple-800 text-white shadow-xs"
+                          : "bg-surface-container-high text-on-surface-variant hover:bg-purple-100"
                           }`}
                       >
                         Form 2: Pelaporan Keaktifan ({pelaporanList.length})
@@ -3691,8 +3691,8 @@ export default function AdminDashboard() {
                       <button
                         onClick={() => { setFormBuilderActiveForm("monev"); setIndividualResponseIndex(0); }}
                         className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${formBuilderActiveForm === "monev"
-                            ? "bg-purple-800 text-white shadow-xs"
-                            : "bg-surface-container-high text-on-surface-variant hover:bg-purple-100"
+                          ? "bg-purple-800 text-white shadow-xs"
+                          : "bg-surface-container-high text-on-surface-variant hover:bg-purple-100"
                           }`}
                       >
                         Form 3: Monev Akademik ({monevList.length})
@@ -3705,8 +3705,8 @@ export default function AdminDashboard() {
                         <button
                           onClick={() => setGformResponseViewMode("tabel")}
                           className={`py-2 px-3 font-bold text-xs border-b-2 transition-all cursor-pointer ${gformResponseViewMode === "tabel"
-                              ? "border-purple-800 text-purple-900"
-                              : "border-transparent text-on-surface-variant hover:text-on-surface"
+                            ? "border-purple-800 text-purple-900"
+                            : "border-transparent text-on-surface-variant hover:text-on-surface"
                             }`}
                         >
                           📋 Tabel Rekapitulasi & Verifikasi
@@ -3715,8 +3715,8 @@ export default function AdminDashboard() {
                         <button
                           onClick={() => setGformResponseViewMode("ringkasan")}
                           className={`py-2 px-3 font-bold text-xs border-b-2 transition-all cursor-pointer ${gformResponseViewMode === "ringkasan"
-                              ? "border-purple-800 text-purple-900"
-                              : "border-transparent text-on-surface-variant hover:text-on-surface"
+                            ? "border-purple-800 text-purple-900"
+                            : "border-transparent text-on-surface-variant hover:text-on-surface"
                             }`}
                         >
                           📊 Ringkasan Analitik
@@ -3725,8 +3725,8 @@ export default function AdminDashboard() {
                         <button
                           onClick={() => setGformResponseViewMode("pertanyaan")}
                           className={`py-2 px-3 font-bold text-xs border-b-2 transition-all cursor-pointer ${gformResponseViewMode === "pertanyaan"
-                              ? "border-purple-800 text-purple-900"
-                              : "border-transparent text-on-surface-variant hover:text-on-surface"
+                            ? "border-purple-800 text-purple-900"
+                            : "border-transparent text-on-surface-variant hover:text-on-surface"
                             }`}
                         >
                           ❓ Per Pertanyaan
@@ -3735,8 +3735,8 @@ export default function AdminDashboard() {
                         <button
                           onClick={() => setGformResponseViewMode("individual")}
                           className={`py-2 px-3 font-bold text-xs border-b-2 transition-all cursor-pointer ${gformResponseViewMode === "individual"
-                              ? "border-purple-800 text-purple-900"
-                              : "border-transparent text-on-surface-variant hover:text-on-surface"
+                            ? "border-purple-800 text-purple-900"
+                            : "border-transparent text-on-surface-variant hover:text-on-surface"
                             }`}
                         >
                           👤 Individual
@@ -3932,10 +3932,10 @@ export default function AdminDashboard() {
                                             ))}
                                           <td className="p-3 text-center">
                                             <span className={`inline-block px-3 py-1 rounded-full text-[10px] font-extrabold uppercase ${st === "Disetujui"
-                                                ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
-                                                : st === "Perlu Perbaikan"
-                                                  ? "bg-rose-100 text-rose-800 border border-rose-300"
-                                                  : "bg-amber-100 text-amber-800 border border-amber-300"
+                                              ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
+                                              : st === "Perlu Perbaikan"
+                                                ? "bg-rose-100 text-rose-800 border border-rose-300"
+                                                : "bg-amber-100 text-amber-800 border border-amber-300"
                                               }`}>
                                               {st}
                                             </span>
@@ -4151,10 +4151,10 @@ export default function AdminDashboard() {
                                             ))}
                                           <td className="p-3 text-center">
                                             <span className={`inline-block px-3 py-1 rounded-full text-[10px] font-extrabold uppercase ${st === "Disetujui"
-                                                ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
-                                                : st === "Perlu Perbaikan"
-                                                  ? "bg-rose-100 text-rose-800 border border-rose-300"
-                                                  : "bg-amber-100 text-amber-800 border border-amber-300"
+                                              ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
+                                              : st === "Perlu Perbaikan"
+                                                ? "bg-rose-100 text-rose-800 border border-rose-300"
+                                                : "bg-amber-100 text-amber-800 border border-amber-300"
                                               }`}>
                                               {st}
                                             </span>
@@ -4373,10 +4373,10 @@ export default function AdminDashboard() {
                                           ))}
                                         <td className="p-3 text-center">
                                           <span className={`inline-block px-3 py-1 rounded-full text-[10px] font-extrabold uppercase ${item.status === "Disetujui"
-                                              ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
-                                              : item.status === "Perlu Perbaikan"
-                                                ? "bg-rose-100 text-rose-800 border border-rose-300"
-                                                : "bg-amber-100 text-amber-800 border border-amber-300"
+                                            ? "bg-emerald-100 text-emerald-800 border border-emerald-300"
+                                            : item.status === "Perlu Perbaikan"
+                                              ? "bg-rose-100 text-rose-800 border border-rose-300"
+                                              : "bg-amber-100 text-amber-800 border border-amber-300"
                                             }`}>
                                             {item.status}
                                           </span>
@@ -5082,21 +5082,18 @@ export default function AdminDashboard() {
 
                 {/* Filter Category, Status & View Mode */}
                 <div className="flex flex-wrap items-center gap-2">
-                  {/* Category Dropdown */}
+                  {/* Category / Tahap Dropdown */}
                   <select
                     value={docCategoryFilter}
                     onChange={(e) => setDocCategoryFilter(e.target.value)}
                     className="px-3 py-2.5 bg-surface-container border border-surface-variant/20 rounded-xl text-xs font-bold text-on-surface outline-none cursor-pointer"
                   >
-                    <option value="Semua">📁 Semua Kategori</option>
+                    <option value="Semua">📁 Semua Tahap & Kategori</option>
+                    <option value="Tahap 1: Pengajuan Pencairan">Tahap 1: Pengajuan Pencairan</option>
+                    <option value="Tahap 2: Pelaporan Keaktifan">Tahap 2: Pelaporan Keaktifan & Lomba</option>
+                    <option value="Tahap 3: Monev Akademik">Tahap 3: Monev Akademik & Ekonomi</option>
                     <option value="Kartu KIP-K">Kartu KIP-K</option>
-                    <option value="SKTM">SKTM</option>
-                    <option value="Keaktifan Ormawa">Keaktifan Ormawa</option>
-                    <option value="Kegiatan Webinar Soft Skill">Webinar Soft Skill</option>
-                    <option value="Keikutsertaan Kompetisi">Keikutsertaan Kompetisi</option>
-                    <option value="Kegiatan Semadiksi">Kegiatan Semadiksi</option>
                     <option value="KHS / Transkrip">KHS / Transkrip</option>
-                    <option value="Dokumen Tambahan">Dokumen Tambahan</option>
                   </select>
 
                   {/* Status Pills */}
@@ -5149,10 +5146,20 @@ export default function AdminDashboard() {
               {/* Table of Documents / Students */}
               <div className="bg-surface-container-lowest border border-surface-variant/30 rounded-2xl overflow-hidden shadow-sm overflow-x-auto">
                 {(() => {
+                  const getDocTahap = (doc: KipkDocument): string => {
+                    if (doc.tahap) return doc.tahap;
+                    if (doc.category === "Tahap 1: Pengajuan Pencairan" || doc.category === "Kartu KIP-K") return "Tahap 1: Pengajuan Pencairan";
+                    if (doc.category === "Tahap 2: Pelaporan Keaktifan" || doc.category === "Keaktifan Ormawa" || doc.category === "Kegiatan Webinar Soft Skill" || doc.category === "Keikutsertaan Kompetisi" || doc.category === "Kegiatan Semadiksi") return "Tahap 2: Pelaporan Keaktifan";
+                    return "Tahap 3: Monev Akademik";
+                  };
+
                   const filteredDocs = kipkDocs.filter((doc) => {
-                    // Category filter
-                    if (docCategoryFilter !== "Semua" && doc.category !== docCategoryFilter) {
-                      return false;
+                    // Category / Tahap filter
+                    if (docCategoryFilter !== "Semua") {
+                      const docStg = getDocTahap(doc);
+                      if (doc.category !== docCategoryFilter && docStg !== docCategoryFilter) {
+                        return false;
+                      }
                     }
                     // Status filter
                     if (docStatusFilter !== "Semua" && doc.status !== docStatusFilter) {
@@ -8770,121 +8777,191 @@ export default function AdminDashboard() {
                     </div>
                   </div>
 
-                  {/* Documents List Table */}
-                  <div className="bg-surface-container-lowest border border-surface-variant/30 rounded-2xl overflow-hidden shadow-sm overflow-x-auto">
-                    <table className="w-full text-left border-collapse">
-                      <thead>
-                        <tr className="bg-surface-container-low border-b border-surface-variant/30 text-on-surface-variant font-bold text-xs uppercase">
-                          <th className="p-3.5 w-10 text-center">No</th>
-                          <th className="p-3.5">Kategori & Judul Berkas</th>
-                          <th className="p-3.5 w-52">Lampiran File</th>
-                          <th className="p-3.5 w-32">Waktu Unggah</th>
-                          <th className="p-3.5 w-24 text-center">Nilai</th>
-                          <th className="p-3.5 w-32 text-center">Status</th>
-                          <th className="p-3.5">Catatan Admin</th>
-                          <th className="p-3.5 w-36 text-center">Aksi Validasi</th>
-                        </tr>
-                      </thead>
-                      <tbody className="divide-y divide-surface-variant/20 text-xs">
-                        {studentDocs.length > 0 ? (
-                          studentDocs.map((doc, idx) => (
-                            <tr key={doc.id} className="hover:bg-surface-container-low/40 transition-colors">
-                              <td className="p-3.5 text-center font-bold text-outline">{idx + 1}</td>
-                              <td className="p-3.5">
-                                <div className="space-y-1">
-                                  <span className={`inline-block px-2 py-0.5 rounded-full text-[10px] font-bold border ${categoryColorMap[doc.category] || "bg-surface-container"}`}>
-                                    {doc.category}
-                                  </span>
-                                  <p className="font-bold text-on-surface text-xs">{doc.title}</p>
+                  {/* Documents List per Tahap (Exact Match User Image 1) */}
+                  {(() => {
+                    const getDocTahap = (doc: KipkDocument): string => {
+                      if (doc.tahap) return doc.tahap;
+                      if (doc.category === "Tahap 1: Pengajuan Pencairan" || doc.category === "Kartu KIP-K") return "Tahap 1: Pengajuan Pencairan";
+                      if (doc.category === "Tahap 2: Pelaporan Keaktifan" || doc.category === "Keaktifan Ormawa" || doc.category === "Kegiatan Webinar Soft Skill" || doc.category === "Keikutsertaan Kompetisi" || doc.category === "Kegiatan Semadiksi") return "Tahap 2: Pelaporan Keaktifan";
+                      return "Tahap 3: Monev Akademik";
+                    };
+
+                    const stagesConfigAdmin = [
+                      {
+                        key: "Tahap 1: Pengajuan Pencairan",
+                        stageNum: "TAHAP 1",
+                        title: "Formulir 1: Pengajuan Pencairan Beasiswa KIP-K",
+                        desc: "Kelengkapan berkas pengajuan pencairan dana beasiswa KIP Kuliah (Surat Rekomendasi Prodi, Surat Pernyataan Materai, & Berkas Pengusul).",
+                        icon: "payments",
+                        bgHeader: "bg-purple-950 text-white",
+                        btnBg: "bg-emerald-600 hover:bg-emerald-700 text-white"
+                      },
+                      {
+                        key: "Tahap 2: Pelaporan Keaktifan",
+                        stageNum: "TAHAP 2",
+                        title: "Formulir 2: Pelaporan Keaktifan & Lomba Mahasiswa KIP-K",
+                        desc: "Kelengkapan berkas pelaporan keaktifan Ormawa/UKM, bukti tangkapan layar grup WA resmi, dan sertifikat prestasi lomba.",
+                        icon: "description",
+                        bgHeader: "bg-emerald-950 text-white",
+                        btnBg: "bg-emerald-600 hover:bg-emerald-700 text-white"
+                      },
+                      {
+                        key: "Tahap 3: Monev Akademik",
+                        stageNum: "TAHAP 3",
+                        title: "Formulir 3: Monev Akademik & Kondisi Ekonomi KIP-K",
+                        desc: "Kelengkapan berkas evaluasi akademik IPK/IPS, transkrip KHS, berkas penunjang ekonomi, dan slip gaji orang tua / wali.",
+                        icon: "analytics",
+                        bgHeader: "bg-amber-950 text-white",
+                        btnBg: "bg-emerald-600 hover:bg-emerald-700 text-white"
+                      }
+                    ];
+
+                    return (
+                      <div className="space-y-6">
+                        {stagesConfigAdmin.map((stg) => {
+                          const stgDocs = studentDocs.filter(d => getDocTahap(d) === stg.key);
+
+                          return (
+                            <div key={stg.key} className="bg-surface border border-surface-variant/30 rounded-3xl p-5 md:p-6 shadow-sm space-y-4 overflow-hidden">
+                              {/* Stage Header Banner (Exact Match Image 1) */}
+                              <div className={`p-4 rounded-2xl ${stg.bgHeader} flex flex-col md:flex-row justify-between items-start md:items-center gap-4`}>
+                                <div className="flex items-center gap-3">
+                                  <div className="p-3 bg-white/10 rounded-xl shadow-xs border border-white/20">
+                                    <span className="material-symbols-outlined text-white text-2xl">{stg.icon}</span>
+                                  </div>
+                                  <div>
+                                    <div className="flex items-center gap-2">
+                                      <span className="px-2.5 py-0.5 bg-white text-purple-950 rounded-full text-[10px] font-black">
+                                        {stg.stageNum}
+                                      </span>
+                                      <h3 className="font-extrabold text-sm md:text-base text-white">{stg.title}</h3>
+                                    </div>
+                                    <p className="text-xs text-purple-200 mt-0.5">{stg.desc}</p>
+                                  </div>
                                 </div>
-                              </td>
-                              <td className="p-3.5">
+
                                 <button
                                   type="button"
-                                  onClick={() => openDocValidationModal(doc)}
-                                  className="flex items-center gap-1.5 p-1.5 bg-surface hover:bg-surface-container rounded-xl border border-surface-variant/20 text-left transition-all cursor-pointer group max-w-[200px]"
-                                  title="Buka pratinjau dokumen resmi"
+                                  onClick={() => openAdminUploadDocModal(selectedStudentForDocs.userName)}
+                                  className={`px-4 py-2 ${stg.btnBg} rounded-xl text-xs font-bold flex items-center gap-1.5 shadow-xs transition-all active:scale-95 cursor-pointer shrink-0`}
                                 >
-                                  <span className={`material-symbols-outlined text-[18px] shrink-0 ${doc.fileType === "image" ? "text-amber-600" : "text-primary"}`}>
-                                    {doc.fileType === "image" ? "image" : "picture_as_pdf"}
-                                  </span>
-                                  <div className="min-w-0">
-                                    <p className="text-[11px] font-bold text-primary truncate group-hover:underline">{doc.fileName}</p>
-                                    <p className="text-[9px] text-outline">{doc.fileSize || "1.5 MB"}</p>
-                                  </div>
+                                  <span className="material-symbols-outlined text-sm">add_circle</span>
+                                  <span>+ Unggah Berkas {stg.stageNum}</span>
                                 </button>
-                              </td>
-                              <td className="p-3.5 text-[11px] text-on-surface-variant font-medium">{doc.uploadedAt}</td>
-                              <td className="p-3.5 text-center">
-                                <span className={`font-black text-sm ${doc.status === "Disetujui" ? "text-primary" : doc.status === "Perlu Perbaikan" ? "text-error" : "text-amber-600"}`}>
-                                  {doc.score}%
-                                </span>
-                              </td>
-                              <td className="p-3.5 text-center">
-                                <span className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-bold border ${doc.status === "Disetujui"
-                                  ? "bg-primary/10 border-primary/20 text-primary"
-                                  : doc.status === "Perlu Perbaikan"
-                                    ? "bg-error/10 border-error/20 text-error"
-                                    : "bg-amber-500/10 border-amber-500/20 text-amber-700"
-                                  }`}>
-                                  <span className="material-symbols-outlined text-[12px]">
-                                    {doc.status === "Disetujui" ? "check_circle" : doc.status === "Perlu Perbaikan" ? "cancel" : "schedule"}
-                                  </span>
-                                  <span>{doc.status}</span>
-                                </span>
-                              </td>
-                              <td className="p-3.5 text-[11px] text-on-surface-variant max-w-[180px]">
-                                {doc.notes ? (
-                                  <span className="line-clamp-2" title={doc.notes}>{doc.notes}</span>
-                                ) : (
-                                  <span className="text-outline italic">Belum ada catatan</span>
-                                )}
-                              </td>
-                              <td className="p-3.5 text-center">
-                                <div className="flex items-center justify-center gap-1">
-                                  <button
-                                    type="button"
-                                    onClick={() => openDocValidationModal(doc)}
-                                    className="px-2.5 py-1.5 bg-primary text-on-primary rounded-lg text-[10px] font-bold hover:brightness-110 active:scale-95 transition-all cursor-pointer flex items-center gap-1 shadow-xs"
-                                    title="Validasi & Pratinjau Dokumen"
-                                  >
-                                    <span className="material-symbols-outlined text-[13px]">rate_review</span>
-                                    <span>Validasi</span>
-                                  </button>
+                              </div>
 
-                                  {doc.status !== "Disetujui" && (
-                                    <button
-                                      type="button"
-                                      onClick={() => quickApproveDoc(doc.id, doc.title, doc.userName)}
-                                      className="p-1.5 text-primary hover:bg-primary/10 rounded-lg transition-colors cursor-pointer"
-                                      title="Setujui Berkas"
-                                    >
-                                      <span className="material-symbols-outlined text-[16px]">check_circle</span>
-                                    </button>
-                                  )}
+                              {/* Stage Table */}
+                              <div className="bg-surface-container-lowest border border-surface-variant/30 rounded-2xl overflow-hidden shadow-sm overflow-x-auto">
+                                <table className="w-full text-left border-collapse">
+                                  <thead>
+                                    <tr className="bg-surface-container-high text-on-surface-variant font-bold text-[11px] uppercase border-b border-surface-variant/30">
+                                      <th className="p-3 text-center w-10">NO</th>
+                                      <th className="p-3 min-w-[200px]">JUDUL BERKAS</th>
+                                      <th className="p-3 min-w-[220px]">LAMPIRAN FILE</th>
+                                      <th className="p-3 min-w-[120px]">WAKTU UNGGAH</th>
+                                      <th className="p-3 text-center w-16">NILAI</th>
+                                      <th className="p-3 text-center w-28">STATUS</th>
+                                      <th className="p-3 min-w-[180px]">CATATAN ADMIN</th>
+                                      <th className="p-3 text-center w-36">AKSI VALIDASI</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody className="divide-y divide-surface-variant/20 text-xs">
+                                    {stgDocs.length > 0 ? (
+                                      stgDocs.map((doc, idx) => (
+                                        <tr key={doc.id} className="hover:bg-surface-container-low/40 transition-colors">
+                                          <td className="p-3 text-center font-mono font-bold text-outline">{idx + 1}</td>
+                                          <td className="p-3">
+                                            <p className="font-extrabold text-on-surface text-xs">{doc.title}</p>
+                                          </td>
+                                          <td className="p-3">
+                                            <button
+                                              type="button"
+                                              onClick={() => openDocValidationModal(doc)}
+                                              className="flex items-center gap-1.5 p-1.5 bg-surface hover:bg-surface-container rounded-xl border border-surface-variant/20 text-left transition-all cursor-pointer group max-w-[200px]"
+                                              title="Buka pratinjau dokumen resmi"
+                                            >
+                                              <span className={`material-symbols-outlined text-[18px] shrink-0 ${doc.fileType === "image" ? "text-amber-600" : "text-primary"}`}>
+                                                {doc.fileType === "image" ? "image" : "picture_as_pdf"}
+                                              </span>
+                                              <div className="min-w-0">
+                                                <p className="text-[11px] font-bold text-primary truncate group-hover:underline">{doc.fileName}</p>
+                                                <p className="text-[9px] text-outline">{doc.fileSize || "1.5 MB"}</p>
+                                              </div>
+                                            </button>
+                                          </td>
+                                          <td className="p-3 text-[11px] text-on-surface-variant font-medium">{doc.uploadedAt}</td>
+                                          <td className="p-3 text-center font-black text-on-surface text-sm">{doc.score}%</td>
+                                          <td className="p-3 text-center">
+                                            <span className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-bold border ${doc.status === "Disetujui"
+                                              ? "bg-primary/10 border-primary/20 text-primary"
+                                              : doc.status === "Perlu Perbaikan"
+                                                ? "bg-error/10 border-error/20 text-error"
+                                                : "bg-amber-500/10 border-amber-500/20 text-amber-700"
+                                              }`}>
+                                              <span className="material-symbols-outlined text-[12px]">
+                                                {doc.status === "Disetujui" ? "check_circle" : doc.status === "Perlu Perbaikan" ? "cancel" : "schedule"}
+                                              </span>
+                                              <span>{doc.status}</span>
+                                            </span>
+                                          </td>
+                                          <td className="p-3 text-[11px] text-on-surface-variant max-w-[180px]">
+                                            {doc.notes ? (
+                                              <span className="line-clamp-2" title={doc.notes}>{doc.notes}</span>
+                                            ) : (
+                                              <span className="text-outline italic">Belum ada catatan</span>
+                                            )}
+                                          </td>
+                                          <td className="p-3 text-center">
+                                            <div className="flex items-center justify-center gap-1">
+                                              <button
+                                                type="button"
+                                                onClick={() => openDocValidationModal(doc)}
+                                                className="px-2.5 py-1.5 bg-primary text-on-primary rounded-lg text-[10px] font-bold hover:brightness-110 active:scale-95 transition-all cursor-pointer flex items-center gap-1 shadow-xs"
+                                                title="Validasi & Pratinjau Dokumen"
+                                              >
+                                                <span className="material-symbols-outlined text-[13px]">rate_review</span>
+                                                <span>Validasi</span>
+                                              </button>
 
-                                  <button
-                                    type="button"
-                                    onClick={() => handleDeleteDoc(doc.id, doc.title)}
-                                    className="p-1.5 text-error hover:bg-error-container/20 rounded-lg transition-colors cursor-pointer"
-                                    title="Hapus Berkas"
-                                  >
-                                    <span className="material-symbols-outlined text-[16px]">delete</span>
-                                  </button>
-                                </div>
-                              </td>
-                            </tr>
-                          ))
-                        ) : (
-                          <tr>
-                            <td colSpan={8} className="text-center py-10 text-outline italic">
-                              Belum ada berkas yang diunggah oleh mahasiswa ini.
-                            </td>
-                          </tr>
-                        )}
-                      </tbody>
-                    </table>
-                  </div>
+                                              {doc.status !== "Disetujui" && (
+                                                <button
+                                                  type="button"
+                                                  onClick={() => quickApproveDoc(doc.id, doc.title, doc.userName)}
+                                                  className="p-1.5 text-primary hover:bg-primary/10 rounded-lg transition-colors cursor-pointer"
+                                                  title="Setujui Berkas"
+                                                >
+                                                  <span className="material-symbols-outlined text-[16px]">check_circle</span>
+                                                </button>
+                                              )}
+
+                                              <button
+                                                type="button"
+                                                onClick={() => handleDeleteDoc(doc.id, doc.title)}
+                                                className="p-1.5 text-error hover:bg-error-container/20 rounded-lg transition-colors cursor-pointer"
+                                                title="Hapus Berkas"
+                                              >
+                                                <span className="material-symbols-outlined text-[16px]">delete</span>
+                                              </button>
+                                            </div>
+                                          </td>
+                                        </tr>
+                                      ))
+                                    ) : (
+                                      <tr>
+                                        <td colSpan={8} className="text-center py-8 text-outline italic">
+                                          Belum ada berkas yang diunggah untuk {stg.title}.
+                                        </td>
+                                      </tr>
+                                    )}
+                                  </tbody>
+                                </table>
+                              </div>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    );
+                  })()}
 
                   {/* Footer */}
                   <div className="flex justify-end pt-4 border-t border-surface-variant/20">
